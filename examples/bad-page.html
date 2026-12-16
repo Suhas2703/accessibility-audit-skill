@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<!-- Test fixture: broken on purpose. "BAD <rule>" marks a violation on the next line. -->
+<!-- BAD A11Y008: no lang -->
+<html>
+<head>
+  <meta charset="utf-8">
+  <!-- BAD A11Y016: zoom is blocked -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <!-- BAD A11Y020: empty title -->
+  <title></title>
+  <style>
+    body { font-family: sans-serif; }
+    a:focus,
+    button:focus {
+      /* BAD A11Y013: no visible focus */
+      outline: none;
+    }
+    /* OK: hides the ring for mouse users only */
+    input:focus:not(:focus-visible) { outline: none; }
+    /* OK: replaced in the same rule */
+    input:focus { outline: 0; box-shadow: 0 0 0 3px #1a5fb4; }
+  </style>
+</head>
+<body>
+  <h1>Acme News</h1>
+  <!-- BAD A11Y009: h1 to h3 -->
+  <h3>Latest story</h3>
+
+  <!-- BAD A11Y001: no alt -->
+  <img src="story.jpg">
+  <p>We opened a new store this week.</p>
+  <!-- BAD A11Y017: vague link text -->
+  <a href="/story">Read more</a>
+
+  <form action="/subscribe">
+    <!-- BAD A11Y005: only a placeholder -->
+    <input type="text" name="topic" placeholder="Topic">
+    <button type="submit">Subscribe</button>
+  </form>
+
+  <!-- OK: decorative image -->
+  <img src="divider.svg" alt="">
+  <!-- OK: linked label -->
+  <label for="city">City</label>
+  <input id="city" type="text" name="city">
+</body>
+</html>
