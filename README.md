@@ -29,19 +29,19 @@ The folder must be named `accessibility-audit`. Replace `<repo-url>` with the ad
 **Claude Code, one project:**
 
 ```bash
-git clone <repo-url> .claude/skills/accessibility-audit
+git clone https://github.com/Suhas2703/accessibility-audit-skill .claude/skills/accessibility-audit
 ```
 
 **Claude Code, all your projects:**
 
 ```bash
-git clone <repo-url> ~/.claude/skills/accessibility-audit
+git clone https://github.com/Suhas2703/accessibility-audit-skill ~/.claude/skills/accessibility-audit
 ```
 
 **GitHub Copilot in VS Code:**
 
 ```bash
-git clone <repo-url> .github/skills/accessibility-audit
+git clone https://github.com/Suhas2703/accessibility-audit-skill .github/skills/accessibility-audit
 ```
 
 To commit the skill with your project, delete the `.git` folder inside the copy first.
