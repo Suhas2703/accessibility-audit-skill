@@ -24,7 +24,7 @@ It covers React (JSX/TSX), Vue, Svelte, HTML, CSS and SCSS, and running pages.
 
 ## Install
 
-The folder must be named `accessibility-audit`. Replace `<repo-url>` with the address of this repository.
+The folder must be named `accessibility-audit`. Replace `https://github.com/Suhas2703/accessibility-audit-skill` with the address of this repository.
 
 **Claude Code, one project:**
 
